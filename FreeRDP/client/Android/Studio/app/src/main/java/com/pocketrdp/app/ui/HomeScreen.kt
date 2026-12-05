@@ -181,8 +181,8 @@ fun ConnectionEditor(
                 OutlinedTextField(value = host, onValueChange = { host = it }, label = { Text("主机地址") }, singleLine = true)
                 OutlinedTextField(value = port, onValueChange = { port = it }, label = { Text("端口") },
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number), singleLine = true)
-                OutlinedTextField(value = username, onValueChange = { username = it }, label = { Text("用户名") }, singleLine = true)
-                OutlinedTextField(value = password, onValueChange = { password = it }, label = { Text("密码") },
+                OutlinedTextField(value = username, onValueChange = { username = it }, label = { Text("用户名（可空）") }, singleLine = true)
+                OutlinedTextField(value = password, onValueChange = { password = it }, label = { Text("密码（可空，无密码账户不填）") },
                     visualTransformation = PasswordVisualTransformation(), singleLine = true)
                 OutlinedTextField(value = domain, onValueChange = { domain = it }, label = { Text("域（可空）") }, singleLine = true)
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -205,7 +205,7 @@ fun ConnectionEditor(
         },
         confirmButton = {
             TextButton(
-                enabled = name.isNotBlank() && host.isNotBlank() && username.isNotBlank(),
+                enabled = name.isNotBlank() && host.isNotBlank(),
                 onClick = {
                     onSave(
                         Connection(
