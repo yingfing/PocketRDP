@@ -1,0 +1,19 @@
+                        -H/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp
+-DCMAKE_SYSTEM_NAME=Android
+-DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+-DCMAKE_SYSTEM_VERSION=23
+-DANDROID_PLATFORM=android-23
+-DANDROID_ABI=arm64-v8a
+-DCMAKE_ANDROID_ARCH_ABI=arm64-v8a
+-DANDROID_NDK=/opt/android-sdk/ndk/27.1.12297006
+-DCMAKE_ANDROID_NDK=/opt/android-sdk/ndk/27.1.12297006
+-DCMAKE_TOOLCHAIN_FILE=/opt/android-sdk/ndk/27.1.12297006/build/cmake/android.toolchain.cmake
+-DCMAKE_MAKE_PROGRAM=/usr/bin/ninja
+-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/build/intermediates/cxx/Debug/3lg3l4v4/obj/arm64-v8a
+-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/build/intermediates/cxx/Debug/3lg3l4v4/obj/arm64-v8a
+-DCMAKE_BUILD_TYPE=Debug
+-B/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/.cxx/Debug/3lg3l4v4/arm64-v8a
+-GNinja
+-DWITH_CLIENT_CHANNELS=ON
+                        Build command args: []
+                        Version: 2

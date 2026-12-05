@@ -1,0 +1,66 @@
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.freerdp.freerdpcore'
+    compileSdkVersion = rootProject.ext.compileApi
+    packagingOptions {
+        jniLibs {
+            pickFirsts += ['lib/arm64-v8a/libfreerdp3.so', 'lib/armeabi-v7a/libfreerdp3.so', 'lib/x86/libfreerdp3.so', 'lib/x86_64/libfreerdp3.so', 'lib/arm64-v8a/libfreerdp-client3.so', 'lib/armeabi-v7a/libfreerdp-client3.so', 'lib/x86/libfreerdp-client3.so', 'lib/x86_64/libfreerdp-client3.so', 'lib/arm64-v8a/libwinpr3.so', 'lib/armeabi-v7a/libwinpr3.so', 'lib/x86/libwinpr3.so', 'lib/x86_64/libwinpr3.so']
+        }
+    }
+
+
+    defaultConfig {
+        minSdkVersion rootProject.ext.minApi
+        targetSdkVersion rootProject.ext.targetApi
+        vectorDrawables.useSupportLibrary = true
+	ndkVersion = "27.1.12297006"
+
+        ndk {
+            File jniLibsDirectory = new File(project.projectDir, "src/main/jniLibs")
+            ArrayList<String> abiFiltersList = new ArrayList<String>()
+            if (new File(jniLibsDirectory, "arm64-v8a/libfreerdp3.so").exists())
+                abiFiltersList.add("arm64-v8a")
+            if (new File(jniLibsDirectory, "armeabi-v7a/libfreerdp3.so").exists())
+                abiFiltersList.add("armeabi-v7a")
+            if (new File(jniLibsDirectory, "x86_64/libfreerdp3.so").exists())
+                abiFiltersList.add("x86_64")
+            if (new File(jniLibsDirectory, "x86/libfreerdp3.so").exists())
+                abiFiltersList.add("x86")
+            
+            abiFilters = abiFiltersList
+        }
+
+        externalNativeBuild {
+            cmake {
+                arguments "-DWITH_CLIENT_CHANNELS=ON"
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+        }
+        debug {
+            jniDebuggable true
+            renderscriptDebuggable true
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    externalNativeBuild {
+        cmake {
+            path file('src/main/cpp/CMakeLists.txt')
+            version '3.28.3'
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.collection:collection:1.4.4'
+}

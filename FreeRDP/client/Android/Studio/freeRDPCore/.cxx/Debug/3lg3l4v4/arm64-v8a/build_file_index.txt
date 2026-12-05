@@ -1,0 +1,1 @@
+/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/CMakeLists.txt

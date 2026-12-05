@@ -1,0 +1,7 @@
+# ninja log v5
+3	540	1796380689471820000	CMakeFiles/freerdp-android.dir/android_jni_utils.c.o	738ef9440c4a0407
+6	546	1796380689490820000	CMakeFiles/freerdp-android.dir/android_jni_callback.c.o	c3f5068524815e54
+1	587	1796380689531820000	CMakeFiles/freerdp-android.dir/android_event.c.o	4a5314b5e261ed9a
+9	607	1796380689550820000	CMakeFiles/freerdp-android.dir/android_cliprdr.c.o	81a95529ebfabafa
+1	619	1796380689562820000	CMakeFiles/freerdp-android.dir/android_freerdp.c.o	3fadc1282916b221
+620	639	1796380689582820000	/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/build/intermediates/cxx/Debug/3lg3l4v4/obj/arm64-v8a/libfreerdp-android.so	30172568215c3150

@@ -1,0 +1,2 @@
+sdk.dir=/opt/android-sdk
+cmake.dir=/opt/android-sdk/cmake/3.28.3

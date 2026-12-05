@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/.cxx/Debug/3lg3l4v4/arm64-v8a",
+  "command": "/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android23 --sysroot=/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dfreerdp_android_EXPORTS -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/freerdp3 -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/winpr3 -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/openssl -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles/freerdp-android.dir/android_event.c.o -c /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/android_event.c",
+  "file": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/android_event.c",
+  "output": "CMakeFiles/freerdp-android.dir/android_event.c.o"
+},
+{
+  "directory": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/.cxx/Debug/3lg3l4v4/arm64-v8a",
+  "command": "/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android23 --sysroot=/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dfreerdp_android_EXPORTS -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/freerdp3 -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/winpr3 -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/openssl -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles/freerdp-android.dir/android_freerdp.c.o -c /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/android_freerdp.c",
+  "file": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/android_freerdp.c",
+  "output": "CMakeFiles/freerdp-android.dir/android_freerdp.c.o"
+},
+{
+  "directory": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/.cxx/Debug/3lg3l4v4/arm64-v8a",
+  "command": "/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android23 --sysroot=/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dfreerdp_android_EXPORTS -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/freerdp3 -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/winpr3 -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/openssl -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles/freerdp-android.dir/android_jni_utils.c.o -c /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/android_jni_utils.c",
+  "file": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/android_jni_utils.c",
+  "output": "CMakeFiles/freerdp-android.dir/android_jni_utils.c.o"
+},
+{
+  "directory": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/.cxx/Debug/3lg3l4v4/arm64-v8a",
+  "command": "/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android23 --sysroot=/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dfreerdp_android_EXPORTS -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/freerdp3 -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/winpr3 -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/openssl -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles/freerdp-android.dir/android_jni_callback.c.o -c /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/android_jni_callback.c",
+  "file": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/android_jni_callback.c",
+  "output": "CMakeFiles/freerdp-android.dir/android_jni_callback.c.o"
+},
+{
+  "directory": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/.cxx/Debug/3lg3l4v4/arm64-v8a",
+  "command": "/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android23 --sysroot=/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dfreerdp_android_EXPORTS -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/freerdp3 -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/winpr3 -isystem /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/include/openssl -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles/freerdp-android.dir/android_cliprdr.c.o -c /workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/android_cliprdr.c",
+  "file": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/android_cliprdr.c",
+  "output": "CMakeFiles/freerdp-android.dir/android_cliprdr.c.o"
+}
+]

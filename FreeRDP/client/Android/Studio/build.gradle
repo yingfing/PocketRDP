@@ -1,0 +1,31 @@
+// PocketRDP —— 手机版 RDP 远程桌面
+// 基于 FreeRDP 3.12 内核（Apache-2.0 / MPL-2.0），UI 使用 Jetpack Compose 全新实现
+buildscript {
+    repositories {
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        mavenCentral()
+        google()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.8.0'
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.0.21'
+        classpath 'org.jetbrains.kotlin:compose-compiler-gradle-plugin:2.0.21'
+    }
+}
+
+ext {
+    compileApi = 35
+    targetApi = 35
+    minApi = 23
+    toolsVersion = '35.0.0'
+}
+
+allprojects {
+    repositories {
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        mavenCentral()
+        google()
+    }
+}

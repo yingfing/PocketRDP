@@ -1,0 +1,6 @@
+*.apk
+build/
+.gradle/
+local.properties
+*.so
+!freeRDPCore/**/jniLibs/**/*.so

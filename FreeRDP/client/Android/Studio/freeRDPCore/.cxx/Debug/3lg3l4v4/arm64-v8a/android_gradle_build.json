@@ -1,0 +1,42 @@
+{
+  "buildFiles": [
+    "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/usr/bin/ninja",
+      "-C",
+      "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/.cxx/Debug/3lg3l4v4/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/usr/bin/ninja",
+    "-C",
+    "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/.cxx/Debug/3lg3l4v4/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "freerdp-android::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "freerdp-android",
+      "output": "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/build/intermediates/cxx/Debug/3lg3l4v4/obj/arm64-v8a/libfreerdp-android.so",
+      "runtimeFiles": [
+        "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/libfreerdp3.so",
+        "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/libfreerdp-client3.so",
+        "/workspace/PocketRDP/FreeRDP/client/Android/Studio/freeRDPCore/src/main/jniLibs/arm64-v8a/libwinpr3.so"
+      ]
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/opt/android-sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": []
+}
